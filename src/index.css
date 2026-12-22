@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #111827;
+    background-color: #f6f7f9;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  button, a, select, input, textarea {
+    outline-color: #ea580c;
+  }
+}
+
+.workflow-grid {
+  background-color: #f6f7f9;
+  background-image: radial-gradient(#d5dae3 1.1px, transparent 1.1px);
+  background-size: 20px 20px;
+}
+
+.flow-dash {
+  stroke-dasharray: 6 6;
+  animation: dashMove 0.7s linear infinite;
+}
+
+@keyframes dashMove {
+  from {
+    stroke-dashoffset: 12;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-dash {
+    animation: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

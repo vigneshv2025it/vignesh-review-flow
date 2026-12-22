@@ -1,0 +1,6 @@
+{
+  "name": "ReviewFlow Lab",
+  "description": "Interactive n8n + Groq customer review analysis agent workflow runner, inspector, and hands-on lab guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
